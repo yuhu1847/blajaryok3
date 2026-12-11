@@ -1,0 +1,14 @@
+# BLAJAR.YOK — Netlify deployment
+# Next.js runtime is provided by the official plugin (@netlify/plugin-nextjs).
+# For a full static export on Netlify, run `npm run build:static` instead and
+# publish the `out/` directory.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

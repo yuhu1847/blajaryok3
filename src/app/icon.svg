@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- BLAJAR.YOK favicon: turtle with graduation cap -->
+  <rect width="64" height="64" rx="14" fill="#438B62"/>
+  <!-- head -->
+  <circle cx="32" cy="36" r="17" fill="#7CC69B"/>
+  <!-- eyes -->
+  <circle cx="26" cy="34" r="2.6" fill="#26352C"/>
+  <circle cx="38" cy="34" r="2.6" fill="#26352C"/>
+  <!-- smile -->
+  <path d="M26 41 Q32 46 38 41" stroke="#26352C" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <!-- graduation cap -->
+  <path d="M32 12 L52 20 L32 28 L12 20 Z" fill="#245C43"/>
+  <path d="M24 24.5 V31 Q32 35 40 31 V24.5" fill="#1E4A36"/>
+  <circle cx="45" cy="24" r="2" fill="#F4C95D"/>
+  <path d="M45 24 V34" stroke="#F4C95D" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── BLAJAR.YOK brand palette ─────────────────────────────── */
+  --color-primary: #438b62;
+  --color-primary-deep: #245c43;
+  --color-primary-light: #6fb98e;
+  --color-primary-soft: #a9d8bc;
+  --color-warm: #fafcf8;
+  --color-mint: #e8f3e9;
+  --color-mint-deep: #d3e9d8;
+  --color-sunny: #f4c95d;
+  --color-sunny-deep: #d9a932;
+  --color-coral: #e99b80;
+  --color-coral-deep: #c97a5e;
+  --color-charcoal: #26352c;
+  --color-charcoal-soft: #47584d;
+
+  /* ── Typography ───────────────────────────────────────────── */
+  --font-heading: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* ── Soft shadows ─────────────────────────────────────────── */
+  --shadow-card: 0 2px 10px rgba(38, 53, 44, 0.06), 0 12px 32px rgba(38, 53, 44, 0.07);
+  --shadow-card-hover: 0 4px 14px rgba(38, 53, 44, 0.09), 0 18px 44px rgba(38, 53, 44, 0.12);
+  --shadow-soft: 0 1px 4px rgba(38, 53, 44, 0.05);
+
+  /* ── Radius scale ─────────────────────────────────────────── */
+  --radius-xl2: 1.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-warm);
+    color: var(--color-charcoal);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+
+  ::selection {
+    background: var(--color-sunny);
+    color: var(--color-charcoal);
+  }
+
+  /* Slim, brand-tinted scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary-soft) transparent;
+  }
+
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Subtle dotted texture used on hero / admin-login backgrounds */
+  .bg-dots {
+    background-image: radial-gradient(rgba(67, 139, 98, 0.14) 1.5px, transparent 1.5px);
+    background-size: 22px 22px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
